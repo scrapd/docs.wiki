@@ -12,7 +12,7 @@ This page summarizes the inventory of deliverables created by cities which pledg
 ## Implementation Ideas
 
 * Maps
-  ** should be interactive
-  ** markers should have at least one meaning
-  ** find why heatmaps vs. single markers vs. clusters
+  * should be interactive
+  * markers should have at least one meaning
+  * find why heatmaps vs. single markers vs. clusters
 
